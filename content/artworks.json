@@ -132,5 +132,11 @@
     "category": "Drawing",
     "image": "assets/silver-scratch-art-web.jpg",
     "description": "A study inspired by an existing artwork, recreated using scratch-art techniques on metallic paper with original decorative details."
+  },
+  {
+    "title": "Quebec City",
+    "category": "Painting",
+    "image": "assets/whatsapp-image-2026-12-14-at-2-30-02-pm.jpeg",
+    "description": "Watercolour on Paper "
   }
 ]
