@@ -109,6 +109,12 @@
     "image": "assets/whatsapp-image-2026-11-19-at-43752-pm.jpeg"
   },
   {
+    "title": "Quebec City",
+    "category": "Painting",
+    "image": "assets/whatsapp-image-2026-12-14-at-2-30-02-pm.jpeg",
+    "description": "Watercolour on Paper "
+  },
+  {
     "title": "Rhythm of Letters",
     "category": "Painting",
     "image": "assets/imag0594.jpg"
@@ -132,11 +138,5 @@
     "category": "Drawing",
     "image": "assets/silver-scratch-art-web.jpg",
     "description": "A study inspired by an existing artwork, recreated using scratch-art techniques on metallic paper with original decorative details."
-  },
-  {
-    "title": "Quebec City",
-    "category": "Painting",
-    "image": "assets/whatsapp-image-2026-12-14-at-2-30-02-pm.jpeg",
-    "description": "Watercolour on Paper "
   }
 ]
